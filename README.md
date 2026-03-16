@@ -1,6 +1,6 @@
 # Tantu
 
-Tantu is a modern, lightweight CSS framework designed for semantic HTML with minimal class usage. It provides elegant, responsive styling for native elements out of the box while offering precise control through a small set of intentional modifier classes.
+**Tantu** is a modern, lightweight CSS framework designed for semantic HTML with minimal class usage. It provides elegant, responsive styling for native elements out of the box while offering precise control through a small set of intentional modifier classes.
 
 Unlike utility-first frameworks that require extensive class declarations or traditional component libraries with heavy JavaScript dependencies, Tantu prioritizes:
 
@@ -12,7 +12,9 @@ Unlike utility-first frameworks that require extensive class declarations or tra
 
 Tantu bridges the gap between classless resets (like Pico.css) and full-featured libraries (like Bootstrap or shadcn/ui), delivering production-ready interfaces with significantly less cognitive load and markup noise.
 
-## Philosophy
+---
+
+# Philosophy
 
 Modern web development has shifted toward utility classes for flexibility, but this often results in verbose HTML that is difficult to read and maintain. At the same time, fully classless approaches can feel restrictive for complex designs.
 
@@ -24,20 +26,36 @@ Tantu takes a hybrid path:
 
 The result: cleaner HTML, faster prototyping, easier maintenance, and full ownership without framework lock-in.
 
-## Features
+---
+
+# Features
 
 - Automatic dark mode via `prefers-color-scheme` and `data-theme` support
 - Customizable design tokens through CSS variables (colors, radius, spacing, typography)
-- Default font: Nunito (with system font stack fallback)
+- Default font: **Nunito** (with system font stack fallback)
 - Responsive typography and layout using container queries where appropriate
 - Full set of common UI components: buttons, forms, cards, alerts, navigation, modals, and more
-- Variants for states and intents: pulse (primary), echo (secondary), surge (success), flare (warning), rupture (danger), glow (info), void (ghost), rim (outline)
-- Size modifiers: .tiny, .small, .large, .huge
+- Variants for states and intents:
+  - `pulse` (primary)
+  - `echo` (secondary)
+  - `surge` (success)
+  - `flare` (warning)
+  - `rupture` (danger)
+  - `glow` (info)
+  - `void` (ghost)
+  - `rim` (outline)
+- Size modifiers:
+  - `.tiny`
+  - `.small`
+  - `.large`
+  - `.huge`
 - Modern browser support (latest Chrome, Firefox, Safari, Edge)
 
-## Installation
+---
 
-### CDN (Quick Start)
+# Installation
+
+## CDN (Quick Start)
 
 ```html
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/YOUR-USERNAME/TantuCSS@latest/dist/tantu.min.css">
